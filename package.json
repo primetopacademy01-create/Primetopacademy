@@ -1,0 +1,1 @@
+{"name":"aster","private":true,"type":"module","scripts":{"build":"vite build","dev":"vite"},"dependencies":{"@emailjs/browser":"^5.0.3","@fontsource/dm-sans":"^5.2.0","@fontsource/dm-serif-display":"^5.2.0","lucide-react":"^0.540.0","react":"^19.1.0","react-dom":"^19.1.0","vite":"^7.0.0"}}
